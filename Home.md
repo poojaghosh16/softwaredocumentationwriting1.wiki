@@ -1,5 +1,5 @@
 Table of Contents
-1. [My topic Title] (#My-Topic-Title)
+1. [My topic Title](#My-Topic-Title)
 
 # riff raff
 
